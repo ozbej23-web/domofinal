@@ -1,0 +1,11 @@
+# PRAVE ocene strank (Google / Mojmojster). Besedila prepišite DOBESEDNO, ničesar ne dodajajte.
+# Vrstice z # na začetku se ne upoštevajo. Po spremembi zaženite: npm run build
+#
+# OCENA: 5,0
+# STEVILO: 12
+# ---
+# IME: Ime P.
+# ZVEZDICE: 5
+# VIR: Google
+# BESEDILO: Dobesedno besedilo ocene.
+# ---

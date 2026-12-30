@@ -1,0 +1,5 @@
+// Ikona za telefon in slika za deljenje povezav.
+import sharp from 'sharp';
+await sharp('favicon.svg', { density: 400 }).resize(180, 180).flatten({ background: '#2A2D31' }).png().toFile('apple-touch-icon.png');
+const o = Buffer.from(`<svg width="1200" height="630"><rect width="1200" height="630" fill="#2A2D31" opacity=".8"/><g fill="none"><path d="M80 170 150 110l70 60" stroke="#B5734A" stroke-width="15"/><path d="M108 194l42-37 42 37" stroke="#F6F3EE" stroke-width="12"/></g><g fill="#fff" font-family="Bahnschrift, Arial" font-weight="700"><text x="250" y="192" font-size="76" letter-spacing="3">DOMOFINAL</text><text x="80" y="350" font-size="68">Ostrešja, strehe</text><text x="80" y="430" font-size="68">in kleparstvo</text></g><text x="80" y="530" font-size="34" fill="#DDA985" font-family="Bahnschrift, Arial">Celjska regija. Brezplačen ogled in ponudba.</text></svg>`);
+await sharp('images/processed/krovca-kritina-16x9-1280.jpg').resize(1200, 630).composite([{ input: o }]).jpeg({ quality: 82 }).toFile('assets/img/og-image.jpg');
